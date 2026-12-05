@@ -1,5 +1,5 @@
 {
-  "last_run": "December 04, 2026 at 05:35 PM",
+  "last_run": "December 05, 2026 at 05:38 PM",
   "establishments": [
     {
       "name": "32768 - CURBSIDE EATS & TREATS",
@@ -94,8 +94,8 @@
     {
       "name": "24591 - SWEET FROG",
       "date": "2016-08-092021-01-202025-07-22",
-      "lat": 44.8279341,
-      "lng": -68.7556674,
+      "lat": 44.8253675,
+      "lng": -68.7578292,
       "color": "green",
       "details": "PassPassPass",
       "address": "878B STILLWATER AVE, BANGOR, ME 04401, Bangor, ME"
@@ -211,8 +211,8 @@
     {
       "name": "27726 - 48 WAKE N SHAKE",
       "date": "2018-09-07",
-      "lat": 44.7884751,
-      "lng": -68.77944,
+      "lat": 44.79013,
+      "lng": -68.7848447,
       "color": "green",
       "details": "Pass",
       "address": "BASS PARK, BANGOR, ME 04401, Bangor, ME"
